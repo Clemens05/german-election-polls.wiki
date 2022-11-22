@@ -1,0 +1,2 @@
+Daten von [dawum.de](https://dawum.de/) (Lizenz: [ODC-ODbL](https://opendatacommons.org/licenses/odbl/1.0/))\
+Data from [dawum.de](https://dawum.de/) (License: [ODC-ODbL](https://opendatacommons.org/licenses/odbl/1.0/))
