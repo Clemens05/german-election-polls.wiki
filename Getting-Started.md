@@ -26,3 +26,26 @@ const Order = require('german-election-polls').Order;
   console.log(polls.data);
 })();
 ```
+
+# Filter your data
+```ts
+const query = polls.select([
+  Query.Survey.Release.isGreater(new Date('2021-11-21'))
+]);
+```
+The example above filters the data and only returns the surveys that were released after 2021-11-21.
+
+# Sort your data
+```ts
+const query = polls.select([
+  Query.Survey.Sort.byParticipants(Order.Asc),
+]);
+```
+The example above filters the data and returns the surveys filtered by the participants in ascending order.
+
+```ts
+const query = polls.select([
+  Query.Survey.Sort.allResults(Order.Desc),
+]);
+```
+The example above filters the data and returns the surveys with the results filtered in descending order.
