@@ -2,4 +2,4 @@ Mit diesem NPM Package kannst du ganz einfach deutsche Wahlumfragen und Parteien
 \
 Alle Codebeispiele werden in diesem Wiki mit TypeScript geschrieben sein. Natürlich kannst du in deinem Projekt auch JavaScript verwenden.\
 \
-**[Get Started!](/Getting-Started)**
+**[Get Started!](/wiki/Getting-Started)**
